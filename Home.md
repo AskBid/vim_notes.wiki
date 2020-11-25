@@ -18,5 +18,7 @@
 | `ESC/`|`o`|insert | blank line after current
 | `ESC v/`| `d`|  CUT| 
 | `ESC v/`| `y`|  COPY| 
-| `ESC v/`| `p`|  PASTE |after cursor| 
-| `ESC v/`| `P`|  PASTE |before cursor| 
+| `ESC v/`| `p`|  PASTE | after cursor| 
+| `ESC v/`| `P`|  PASTE | before cursor| 
+| `ESC v/`| `yyp`|  EDIT | Duplicate Line
+| `ESC v/`| `dd`|  DEL |  Delete Line
