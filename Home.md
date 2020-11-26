@@ -2,6 +2,7 @@
 |-|-|-|-|
 | `ESC/`| `v`|mode | selection mode| 
 | `ESC/`| `V`| mode |selection mode LINE| 
+| `ESC/`| `:set nu`| view |set the lines number| 
 | `ESC/`| `gg`| move |beginning of text| 
 | `ESC/`| `GG`| move |end of text| 
 | `ESC/`| `w`| move |word forward| 
