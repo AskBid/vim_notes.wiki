@@ -23,3 +23,9 @@
 | `ESC v/`| `P`|  PASTE | before cursor| 
 | `ESC v/`| `yyp`|  EDIT | Duplicate Line
 | `ESC v/`| `dd`|  DEL |  Delete Line
+
+
+for nvim just create a file `~/.config/nvim/init.vim`, nvim will load it at teh start you can check by typing `:scriptnames` in nvim.
+In that file you can redirect to you own vimrc file `source ~/.vimrc`.
+So that you can now use that same file in visual studio code by going into settings then in extensions vim, look for vimrc and then you can set the right path and enable the vimrc option.
+
